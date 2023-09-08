@@ -1,1 +1,1 @@
-<img width="983" alt="BanKan-Schema" src="https://github.com/emaranowski/BanKan/assets/128769940/62867644-83cb-42c0-b9da-1c4a1f174bb4">
+<img width="941" alt="BanKan-Schema" src="https://github.com/emaranowski/BanKan/assets/128769940/74a9df5d-0311-42db-8dd1-6068a095089e">
